@@ -1,7 +1,6 @@
 import * as fs from "fs"
 
 const input : string = fs.readFileSync('input/day3.txt', 'utf8');
-
 const visited : Set<string> = new Set<string>();
 let x : number = 0, y : number = 0;
 
