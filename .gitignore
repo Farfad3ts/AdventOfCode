@@ -29,3 +29,4 @@ typings
 .next      # Next.js
 .nuxt      # Nuxt.js
 out
+package-lock.json
