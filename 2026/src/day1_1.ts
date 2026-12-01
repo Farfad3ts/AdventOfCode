@@ -1,7 +1,6 @@
 import * as fs from "fs"
 
 const input = fs.readFileSync("input/day1.txt", "utf-8").split("\n").map(Number).sort();
-
 let result = new Map<number, number>();
 
 for(let i = 0; i < input.length; i++) {
@@ -11,10 +10,10 @@ for(let i = 0; i < input.length; i++) {
     result.set(input[i], (result.get(input[i]) ?? 0) + 1);
 }
 
-const sortedArray = Array.from(result).sort((a, b) => b[1] - a[1]);
-const sortedMap = new Map(sortedArray);
+const sortedMap = new Map(Array.from(result).sort((a, b) => b[1] - a[1]));
 const iterator = sortedMap.keys();
 let acc = 1;
+
 for(let i = 0; i < 3; ++i){
     acc *= iterator.next().value ?? 0;
 }
