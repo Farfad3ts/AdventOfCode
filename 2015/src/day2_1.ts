@@ -2,7 +2,6 @@ import * as fs from "fs"
 
 const input : number[][] = fs.readFileSync("input/day2.txt", "utf8").split("\r\n").map(v => v.split("x").map(x => Number(x)))
 
-
 let result = 0
 for (let line of input) {
     let length = line[0] * line[1];
