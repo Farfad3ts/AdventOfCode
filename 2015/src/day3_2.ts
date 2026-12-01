@@ -1,7 +1,6 @@
 import * as fs from "fs"
 
 const input: string = fs.readFileSync('input/day3.txt', 'utf8');
-
 let [y, x] = [
     [0, 0],
     [0, 0],
@@ -20,4 +19,5 @@ for (let i = 0; i < input.length; i++) {
     x[i % 2] += dx;
     houses.add([x[i % 2], y[i % 2]].join());
 }
+
 console.log(houses.size)
