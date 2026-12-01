@@ -10,8 +10,9 @@ while (isHashGood == false) {
     if (hash[0] == "0" && hash[1] == "0" && hash[2] == "0" && hash[3] == "0" && hash[4] == "0" && hash[5] == "0") {
         isHashGood = true;
     }
-    else
+    else{
         index++
+    }
 }
 
 console.log(index)
