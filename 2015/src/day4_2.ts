@@ -1,7 +1,6 @@
 import * as crypto from "crypto"
 
 let stringToHash: string = "yzbqklnj";
-
 let isHashGood : boolean = false;
 let index : number = 0;
 while (isHashGood == false) {

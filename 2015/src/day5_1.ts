@@ -5,7 +5,7 @@ const vowels : string = "aeiou";
 const forbiddenStrings : string[] = ["ab", "cd", "pq", "xy"];
 
 let result : number = 0;
-for (let line of input) {
+for (const line of input) {
     let vowelCount : number = 0;
     let hasDoubleLetter : boolean = false;
     for (let i = 0; i < line.length; i++) {
